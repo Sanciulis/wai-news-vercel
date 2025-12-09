@@ -1,52 +1,7 @@
+<<<<<<< HEAD
 # 📰 WAI News - Portal de Notícias de IA Automatizado (Vercel)
 
 Portal de notícias sobre Inteligência Artificial 100% automatizado que gera, ilustra e publica conteúdo 24/7 sem intervenção humana. Versão otimizada para Vercel.
-
-## 🚀 Deploy no Vercel
-
-### 1. Pré-requisitos
-
-- Conta no [Vercel](https://vercel.com)
-- Conta no [GitHub](https://github.com) (para OAuth)
-- Conta no [Vercel Postgres](https://vercel.com/storage/postgres)
-- Tokens de API para os serviços de IA
-
-### 2. Configuração do Banco de Dados
-
-1. Acesse [Vercel Postgres](https://vercel.com/storage/postgres)
-2. Crie um novo banco de dados
-3. Copie a `DATABASE_URL` fornecida
-
-### 3. Configuração das Variáveis de Ambiente
-
-No painel do Vercel, adicione as seguintes variáveis de ambiente:
-
-```bash
-# Database
-DATABASE_URL="postgresql://..."
-
-# NextAuth
-NEXTAUTH_URL="https://your-domain.vercel.app"
-NEXTAUTH_SECRET="your-secret-key-here"
-
-# GitHub OAuth
-GITHUB_ID="your-github-client-id"
-GITHUB_SECRET="your-github-client-secret"
-
-# AI Models
-GITHUB_TOKEN="your-github-token"
-GOOGLE_AI_API_KEY="your-google-ai-api-key"
-
-# DuckDuckGo Search
-DUCKDUCKGO_API_KEY="your-duckduckgo-api-key"
-
-# EmailJS (para newsletter)
-EMAILJS_SERVICE_ID="your-emailjs-service-id"
-EMAILJS_TEMPLATE_ID="your-emailjs-template-id"
-EMAILJS_PUBLIC_KEY="your-emailjs-public-key"
-```
-
-### 4. Deploy
 
 1. Conecte seu repositório GitHub ao Vercel
 2. Configure o build command: `npm run build`
@@ -162,3 +117,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 ---
 
 **Desenvolvido com ❤️ para a comunidade de IA**
+=======
+# wai-news-vercel
+ 📰 WAI News - Portal de Notícias de IA Automatizado (Vercel)
+>>>>>>> 2fb02ecba25692f9eaa7f8cae071aedf73d3d744
